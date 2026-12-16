@@ -1,6 +1,8 @@
 {
   "_note": "Per-repo inputs for the SV Way compliance checker (canonical copy: Stadium-Ventures/sv-registry scripts/compliance/sv-way-check.cjs). Authored 2026-07-29 (WP1 role-declaration pass); values established by reading this repo's files, not inference. Corrected 2026-09-28 (roster cutover: upstream now switchable via ROSTER_SOURCE).",
   "repo": "Stadium-Ventures/sv-team-intel",
+  "flywheel_phase": ["scouting", "field-ops"],
+  "_flywheel_phase_why": "From its sv-internal-hub card (registry/sv-teamintel.json flywheel_phase), copied 2026-12-16 (BE 12/16 config pass via PMA). The hub's five phases: scouting, deal-intake, athlete-dev, field-ops, evidentiary-finance.",
   "roles": {
     "public/": "surface",
     "data/": "write-home",
